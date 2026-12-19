@@ -2,8 +2,9 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:680px;padding:20px 16px 110px;background:#f4f7fc;color:#142339;font:15px/1.55 system-ui,'Malgun Gothic',sans-serif;letter-spacing:-.4px}header,.flex,nav,summary{display:flex;align-items:center;justify-content:space-between;gap:8px}header{margin:4px 0 20px;font-size:21px;font-weight:800}button,select,input{font:inherit;font-weight:600;color:inherit;cursor:pointer;border:0;background:white;padding:10px 12px;border-radius:12px;min-width:0}button:hover,select:hover{filter:brightness(.96)}input{width:100%;border:1px solid #dfe6f2;font-size:16px;margin:6px 0 12px}section,article,dialog{background:white;border:0;border-radius:22px;padding:19px;margin:14px 0;box-shadow:0 5px 18px #233c6510}section{color:white;background:radial-gradient(circle at 100% 0,#518dff,transparent 50%),linear-gradient(130deg,#0944e1,#1764fa);padding:21px}h1{font-size:clamp(27px,7.7vw,39px);margin:3px 0 17px;letter-spacing:-1.4px}section .flex{background:white;color:#16233c;border-radius:15px;padding:15px 10px}section .flex div{width:50%;padding-left:6px;font-size:clamp(14px,3.9vw,18px);font-weight:750}section .flex div+div{border-left:1px solid #e1e7f2;padding-left:15px}small{display:block;color:#65738b;font-size:12px;font-weight:500}h2{font-size:18px;margin:6px 0}summary{list-style:none;cursor:pointer;padding:15px 0}summary::-webkit-details-marker{display:none}details+details{border-top:1px solid #edf0f5}summary b:first-of-type{flex:1;overflow-wrap:anywhere}summary b:last-child{text-align:right;white-space:nowrap}i{font-style:normal;font-weight:800;color:#1157eb;background:#e9f2ff;border-radius:50%;width:35px;line-height:35px;text-align:center}.in,.on{color:#1259eb}.out{color:#d6384f}.out i{background:#fff0ef;color:inherit}summary b:first-of-type{color:#142339}nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);background:white;width:min(100%,680px);padding:9px 10px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px #283d6010}nav button{flex:1;font-size:14px}.on{background:#ebf2ff}.primary{background:#1159eb;color:white}dialog{margin:auto;width:min(94%,430px);color:inherit}dialog::backdrop{background:#12243d77}aside{background:#fff5df;color:#795014;padding:11px 14px;border-radius:13px;font-size:13px;margin:14px 0}p{overflow-wrap:anywhere}#actions button{flex:1}#logo{display:inline-block;color:white;background:#155ef5;border-radius:12px;text-align:center;width:36px;line-height:36px}#period{max-width:42%} @media(max-width:370px){body{padding:12px 9px 95px}article,section{padding:13px}button{padding:9px}i{display:none}}@media print{nav,button,input,select,#actions{display:none}body{background:white;padding:0}section{color:black}details{break-inside:avoid}}
 select:empty,nav:empty{display:none}#sync{font-size:11px;color:#087650}header{font-size:18px}header select{font-size:14px} body{padding-top:max(16px,env(safe-area-inset-top));padding-bottom:calc(110px + env(safe-area-inset-bottom));font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}input,button,summary,select{min-height:44px;touch-action:manipulation}input,select,#period{font-size:16px;max-width:100%}#period{max-width:40%;padding:8px}header{gap:4px}#sync{white-space:nowrap}.hero{position:relative;padding:27px 22px;overflow:hidden}.hero h1{margin:5px 0 0;font-size:clamp(25px,7vw,34px)}.tag{font-size:13px;color:#e1edff}.hero svg{position:absolute;right:4%;width:27%;top:50%;max-width:125px;transform:translateY(-50%)}.authcard{padding:24px}.authcard h2{font-size:21px;margin:0 0 20px}.authcard label{font-size:14px;font-weight:650}.authcard input{padding:14px;margin-bottom:17px}.authcard button{font-size:17px;padding:14px;margin-top:5px}.authcard small{text-align:center;line-height:1.7}.first,.back{padding:0 16px;color:#506583;font-size:14px}.first summary{font-weight:bold}.first[open] span{transform:rotate(45deg)}#msg{color:#b01e35;font-size:14px}dialog{max-height:86vh;max-height:86dvh;overflow:auto;overscroll-behavior:contain}nav{gap:2px}nav button{white-space:nowrap;padding:10px 3px}input[type=file]{font-size:14px}input::file-selector-button{padding:8px;background:#eef4ff;color:#124bcf;border:none;border-radius:6px}input[type=datetime-local]{display:block;width:100%;min-width:0;appearance:none}.flex button{min-width:0}.flex{flex-wrap:wrap}section .flex{flex-wrap:nowrap}summary b:first-of-type{min-width:0}summary b:last-child{flex:none}@media(max-width:390px){header{font-size:16px}#logo{width:28px;line-height:30px}#period{padding:4px}#sync{font-size:10px}section .flex div+div{padding-left:6px}section .flex div{font-size:13px}nav button{font-size:13px}.authcard{padding:19px}summary{font-size:14px}summary i{display:none}}@media(max-width:340px){#sync{white-space:normal;max-width:50px}#period{font-size:13px}.hero svg{right:1%}}@media(min-width:700px){body:has(.authcard){max-width:506px;padding-top:7vh}}
+#signOut{font-size:13px;color:#1351c6;padding:8px;white-space:nowrap}header:has(#signOut:not([hidden])) #period{width:34%;padding:3px;font-size:14px}header:has(#signOut:not([hidden])){gap:3px}.bank{background:#edf4ff;border-radius:12px;padding:0 10px;margin:12px 0}.bank summary{font-weight:700;color:#1755b6}.bank summary:after{content:'＋'}.bank[open] summary:after{content:'−'}.bankrow{border-bottom:1px solid #d8e2f1;padding:12px 0}.bankrow img{width:100%;border-radius:6px}.bankrow input[type=checkbox]{width:20px;min-height:20px;vertical-align:middle}.bankrow input{margin:4px 0;padding:6px}.bankrow select{background:#edf4ff}.bankrow .flex input{flex:1}.bankbar{position:sticky;bottom:0;background:white;padding:10px 0;box-shadow:0 -4px 14px #16263d0a}.bankbar small{margin-bottom:6px}button:disabled{opacity:.52}dialog:has(.bankbar){padding-bottom:0} @media(max-width:350px){header:has(#signOut:not([hidden])) #logo{display:none}}
 </style>
-<header><span><span id=logo>₩</span> <span id=club>정다울</span></span><small id=sync></small><select id=period aria-label="조회 기간"></select></header>
+<header><span><span id=logo>₩</span> <span id=club>정다울</span></span><small id=sync></small><select id=period aria-label="조회 기간"></select><button id=signOut hidden onclick="logout()">로그아웃</button></header>
 <main id=screen><article>정다울 서버에 연결하고 있습니다. 자바스크립트를 허용해 주세요.</article></main><nav id=tabs></nav><dialog id=pop></dialog>
 <script>
 const project="dytedmvmsqcwvmsnkizl",publishable="sb_publishable_S6rozgn3fYATYIhj0wcXcg_CRKkL96d",endpoint='https://'+project+'.supabase.co/functions/v1/jd-ledger-v1',socketURL='wss://'+project+'.supabase.co/realtime/v1/websocket?apikey='+encodeURIComponent(publishable)+'&vsn=1.0.0'
@@ -80,15 +81,17 @@ function months(sel){let m=[...new Set(db.rows.map(x=>x[0].slice(0,7)))].sort().
 period.onchange=draw
 function go(t){tab=t;q='';filter=0;draw();scrollTo(0,0)}
 function draw(){
+$('signOut').hidden=tab!==0;period.hidden=!admin&&tab===3;$('sync').hidden=tab===0||(!admin&&tab===3)
 $('club').textContent=db.title
 $('tabs').innerHTML=['홈','거래장부','입금별 합계','내 정보'].map((v,i)=>'<button class="'+(i==tab?'on':'')+'" onclick="go('+i+')">'+v+'</button>').join('')
-let a=db.rows.slice().sort((a,b)=>a[0].localeCompare(b[0])),bal=1394601,gap=-27000-a.filter(x=>!x[4]&&x[0]>'2025-12-14T11:57'&&x[0]<'2026-02-25T08:54').reduce((s,x)=>s+x[2],0),used=false
-list=a.map(x=>{if(!used&&x[0]>='2026-02-25T08:54'){bal+=gap;used=true}bal+=x[2];return [...x.slice(0,5),bal,x[6],x[7]]}).reverse().filter(x=>x[0].startsWith(period.value))
+if(!admin&&tab===3){$('screen').innerHTML='<article><h2>회원정보</h2><p>아이디　'+esc(db.id)+'</p><button class=on onclick="account()">비밀번호 변경</button></article>';return}
+let a=db.rows.slice().sort((a,b)=>a[0].localeCompare(b[0])),bal=1394601,gap=30000-a.filter(x=>!x[4]&&x[0]>'2025-12-14T11:57'&&x[0]<'2026-01-06T07:41').reduce((s,x)=>s+x[2],0),used=false
+list=a.map(x=>{if(!used&&x[0]>='2026-01-06T07:41'){bal+=gap;used=true}bal+=x[2];return [...x.slice(0,5),bal,x[6],x[7]]}).reverse().filter(x=>x[0].startsWith(period.value))
 let last=list[0],inc=sum(list,1),out=sum(list,-1)
 $('screen').innerHTML='<small>'+(admin?'총무용 · 실시간 공유':'회원용 · 읽기 전용')+'</small>'+(tab==3?'':'<section>조회 말 잔액　'+last[0].slice(0,10)+'<h1>'+won(last[5])+'</h1><div class=flex><div><small class=in>↓ 입금 '+list.filter(x=>x[2]>0).length+'건</small>'+won(inc)+'</div><div><small class=out>↑ 출금 '+list.filter(x=>x[2]<0).length+'건</small>'+won(out)+'</div></div></section>')+
 (admin&&tab==0?'<div id=actions class=flex><button class=primary onclick="edit(-1,1)">＋ 입금 등록</button><button onclick="edit(-1,-1)">－ 출금 등록</button></div>':'')+
-(gap&&(!period.value||['2026','2026-02','2025','2025-12'].includes(period.value)||tab==3)?'<aside>원본 24~25쪽 사이 잔액 차이 '+won(gap)+' · 거래 합계 제외<br>2025.12.14 이후 ~ 2026.02.25 첫 입금 전</aside>':'')+
-(tab==3?'<article><h2>장부 안내</h2><p>첫 거래 직전 잔액 1,394,601원은 역산한 이월금입니다. 2022~2026년 결산 표기와 연도 구분을 기준으로 날짜를 정리했습니다. 잔액 차이는 2026.02.25부터 반영합니다. 공백 기간에 거래를 추가하면 남은 차이를 다시 계산합니다.</p><p>거래를 누르면 원본 쪽수와 메모가 보입니다. 입금별 합계는 회비 외 입금도 포함합니다.</p><button onclick="csv()">전체 CSV 저장</button></article>'+manage() :
+(gap&&(!period.value||['2026','2026-01','2025','2025-12'].includes(period.value)||tab==3)?'<aside>확인되지 않은 잔액 차이 '+won(gap)+' · 거래 합계 제외<br>2025.12.14 이후 ~ 2026.01.06 첫 입금 전</aside>':'')+
+(tab==3?'<article><h2>장부 안내</h2><p>첫 거래 직전 잔액 1,394,601원은 역산한 이월금입니다. 2022~2026년 결산 표기와 연도 구분을 기준으로 날짜를 정리했습니다. 잔액 차이는 2026.01.06부터 반영합니다. 공백 기간에 거래를 추가하면 남은 차이를 다시 계산합니다.</p><p>거래를 누르면 원본 쪽수와 메모가 보입니다. 입금별 합계는 회비 외 입금도 포함합니다.</p><button onclick="csv()">전체 CSV 저장</button></article>'+manage() :
 tab==2?'<article><h2>입금별 합계</h2><small>입금자명과 적요 기준 · 선택하면 거래 조회</small>'+groups()+'</article>':
 '<article>'+(tab==0?'<div class=flex><h2>최근 거래내역</h2><button class=in onclick="go(1)">전체보기 ›</button></div>':'<input id=query placeholder="이름, 사용처, 메모 검색" oninput="q=this.value;render()"><div id=filters class=flex></div>')+'<div id=items></div></article>')
 if(tab<2)render()
@@ -102,9 +105,142 @@ $('items').innerHTML=(tab?'<p><small>'+r.length+'건 · 입금 '+won(sum(r,1))+'
 }
 function download(name,data,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 function csv(){let s=period.value;period.value='';draw();download('ledger.csv','\uFEFF일시,거래명,금액,메모,원본쪽,거래후잔액\r\n'+list.slice().reverse().map(x=>x.slice(0,6).map(v=>'"'+(typeof v=='string'&&/^[=+@-]/.test(v)?"'":"")+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv');period.value=s;draw()}
+
+// Read bank screenshots on the treasurer's device. No pixels go to the ledger API.
+function normalName(name,amount){let v=name.trim().replace(/\s+/g,' ');return amount>0&&v.replace(/\s/g,'')===db.alias?.[0]?db.alias[1]:v}
+function bankKey(dt,v){return dt.slice(0,16)+'|'+Number(v)}
+function bankPlan(items,stored){
+ const known=new Map(stored.map(r=>[bankKey(r[0],r[2]),normalName(r[1],r[2])]))
+ return items.map(x=>{
+ let {dt,n,v}=x,k=bankKey(dt,v)
+ n=normalName(n,v)
+ if(!/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(dt)||dt<'2022-01-10T10:14'||!Number.isFinite(Date.parse(dt+'Z'))||new Date(dt+'Z').toISOString().slice(0,16)!==dt||!v||!Number.isSafeInteger(v)||Math.abs(v)>=1e11)return '확인 필요'
+ if(known.has(k))return known.get(k)===n?'중복 제외':'같은 시각·금액 제외'
+ if(!n||n.length>60)return '확인 필요'
+ if(x.include)known.set(k,n)
+ return x.include?'신규':'선택 안 함'
+ })
+}
+async function bankEngine(){
+ const base='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/'
+ if(!window.Tesseract)await new Promise((ok,fail)=>{let el=document.createElement('script');el.src=base+'tesseract.min.js';el.crossOrigin='anonymous';el.onload=ok;el.onerror=()=>fail(Error('문자 인식 도구를 불러오지 못했습니다.'));document.head.append(el)})
+ return Tesseract.createWorker(['kor','eng'],1,{workerPath:base+'worker.min.js',corePath:'https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1',errorHandler:()=>{}})
+}
+function bankBands(c){
+ const w=c.width,h=c.height,p=c.getContext('2d').getImageData(0,0,w,h).data,dark=p[4*Math.floor(h/2)*w]<135
+ function ink(i){return dark?Math.max(p[i],p[i+1],p[i+2])>85:Math.min(p[i],p[i+1],p[i+2])<185}
+ let bands=[],start=-1,last=-1
+ for(let y=0;y<h;y++){
+ let count=0
+ for(let x=Math.floor(.705*w);x<.99*w;x++)if(ink((y*w+x)*4))count++
+ if(count>=w*.011){if(start<0)start=y;last=y}
+ if(start>=0&&(y-last>w*.006||y===h-1)){
+ if(last-start>w*.012&&last-start<w*.065)bands.push({y:(start+last)/2,h:last-start+1})
+ start=-1
+ }}
+ let pairs=[]
+ for(let i=0;i<bands.length-1;i++){
+ let a=bands[i],b=bands[i+1],dist=(b.y-a.y)/w
+ if(dist<.033||dist>.087||a.h<b.h*.79)continue
+ let blue=0,inked=0
+ for(let y=Math.floor(a.y-a.h/2)+1;y<=a.y+a.h/2;y++)for(let x=Math.floor(.71*w);x<.99*w;x++){
+ let j=4*(w*y+x);if(ink(j)){inked++;if(p[j+2]>p[j]+42)blue++}
+ }
+ pairs.push({a,b,positive:blue>inked*.23});i++
+ }
+ function crop(band,left,right){
+ let y=Math.max(0,Math.floor(band.y-band.h*.5-w*.006)),end=Math.min(h,Math.ceil(band.y+band.h*.5+w*.006)),x=Math.floor(w*left),width=Math.floor((right-left)*w)
+ let block=c.getContext('2d').getImageData(x,y,width,end-y),d=block.data,inkCount=0
+ for(let j=0;j<d.length;j+=4){
+ let val=dark?Math.max(d[j],d[j+1],d[j+2]):255-Math.min(d[j],d[j+1],d[j+2])
+ if(val>85)inkCount++
+ d[j]=d[j+1]=d[j+2]=255-Math.min(255,Math.max(0,(val-45)*2.7))
+ }
+ if(inkCount<w*w*.00016)return null
+ let tmp=document.createElement('canvas');tmp.width=width;tmp.height=end-y;tmp.getContext('2d').putImageData(block,0,0)
+ let target=document.createElement('canvas'),scale=44/band.h;target.width=Math.round(width*scale)+32;target.height=Math.round((end-y)*scale)+28
+ let ctx=target.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,target.width,target.height);ctx.drawImage(tmp,16,14,target.width-32,target.height-28);return target
+ }
+ return {pairs,crop}
+}
+function bankDate(s){let m=s.match(/^(\d{1,2})[.,/](\d{1,2})$/);return m&&+m[1]<=12&&+m[2]<=31?m[1].padStart(2,'0')+'-'+m[2].padStart(2,'0'):''}
+function bankTime(s){let m=s.replace(/[^0-9]/g,'').match(/^(\d{1,2})(\d\d)$/);return m&&+m[1]<24&&+m[2]<60?m[1].padStart(2,'0')+':'+m[2]:''}
+let batch=[],scanning=false
+async function readBank(input){
+ if(!admin||scanning||!input.files.length)return
+ let files=Array.from(input.files),year=Number($('bankyear').value)
+ if(!Number.isInteger(year)||year<2022||year>2100)return alert('거래 연도를 확인해 주세요.')
+ batch=[];scanning=true;pop.innerHTML='<h2>거래내역 사진 읽기</h2><p id=progress>한글 인식 준비 중… 처음에는 시간이 걸립니다.</p><small>사진은 기기에서 처리합니다. 완료할 때까지 화면을 닫지 마세요.</small><button onclick="pop.close()">취소</button>'
+ let worker,stopped=false
+ const cancel=()=>{stopped=true;worker?.terminate()};pop.addEventListener('close',cancel,{once:true})
+ const limit=async (p,ms=30000)=>{let timer;try{return await Promise.race([p,new Promise((_,fail)=>timer=setTimeout(()=>fail(Error('문자 인식 시간이 초과되었습니다. 연결을 확인하세요.')),ms))])}finally{clearTimeout(timer)}}
+ try{
+ worker=await limit(bankEngine(),90000)
+ if(stopped)return
+ let read=async c=>{if(!c)return '';if(stopped)throw Error('취소');return (await limit(worker.recognize(c))).data.text.replace(/\s/g,'')}
+ for(let [idx,file] of files.entries()){
+ let img=new Image(),url=URL.createObjectURL(file);img.src=url
+ try{await img.decode()}finally{URL.revokeObjectURL(url)}
+ let c=document.createElement('canvas');c.width=900;c.height=Math.round(900*img.height/img.width);if(c.height>6000)throw Error('사진을 나눠서 올려 주세요.')
+ c.getContext('2d').drawImage(img,0,0,900,c.height)
+ let {pairs,crop}=bankBands(c);if(pairs.length>45)throw Error('사진을 나눠서 올려 주세요.')
+ let group=[],prior='',yr=year
+ await worker.setParameters({tessedit_pageseg_mode:'7',tessedit_char_whitelist:'0123456789.,:-/'})
+ for(let [i,{a,b,positive}] of pairs.entries()){
+ if(stopped)return
+ $('progress').textContent=(idx+1)+' / '+files.length+'장 · 날짜와 금액 '+(i+1)+' / '+pairs.length
+ let dc=crop(a,0,.134),day=dc?bankDate(await read(dc)):prior
+ if(day&&prior&&day.startsWith('12')&&prior.startsWith('01'))yr--
+ prior=day
+ let time=bankTime(await read(crop(b,.134,.31))),amt=await read(crop(a,.64,.931)),bal=await read(crop(b,.64,.94))
+ let v=Number(amt.replace(/\D/g,''))*(positive&&!amt.includes('-')?1:-1)
+ let dt=day&&time?yr+'-'+day+'T'+time:''
+ let preview=document.createElement('canvas');preview.width=640;preview.height=86;preview.getContext('2d').drawImage(c,0,a.y-31,900,121,0,0,640,86)
+ group.push({dt,v,n:'',bal:Number(bal.replace(/\D/g,'')),preview:preview.toDataURL('image/jpeg',.88),a,day,time,positive})
+ }
+ await worker.setParameters({tessedit_pageseg_mode:'7',tessedit_char_whitelist:''})
+ for(let [i,x] of group.entries()){
+ if(stopped)return
+ $('progress').textContent=(idx+1)+' / '+files.length+'장 · 거래명 '+(i+1)+' / '+group.length
+ x.n=normalName((await read(crop(x.a,.134,.605))).replace(/^[|:]+|[|:]+$/g,''),x.v)
+ let before=group[i+1],after=group[i-1]
+ x.verified=!!(x.bal&&before?.bal&&x.bal-before.bal===x.v)
+ if(before?.bal&&x.bal&&Math.abs(x.bal-before.bal)===Math.abs(x.v)){x.v=x.bal-before.bal;x.verified=true;x.n=normalName(x.n,x.v)}
+ x.include=!!(x.verified&&x.dt&&x.v&&x.n)
+ batch.push(x)
+ }
+ c.width=c.height=1
+ }
+ if(!batch.length)throw Error('거래를 찾지 못했습니다. 날짜가 왼쪽, 금액과 잔액이 오른쪽인 전체 화면 캡처를 선택하세요.')
+ if(!stopped)bankReview()
+ }catch(e){if(!stopped){pop.innerHTML='<h2>사진 확인 필요</h2><p id=why></p><button onclick="pop.close()">닫기</button>';$('why').textContent=e.message||'선명한 캡처로 다시 시도하세요.'}}
+ finally{pop.removeEventListener('close',cancel);worker?.terminate();scanning=false}
+}
+function bankReview(){
+ pop.innerHTML='<h2>사진 거래 확인</h2><small>원본과 이름·날짜·금액을 비교하세요. 잔액 검산이 안 된 행은 확인 후 선택하세요. 같은 분에 같은 금액은 한 번만 등록합니다.</small><div id=bankRows>'+batch.map((x,i)=>`<div class="bankrow"><img alt="거래 원본 ${i+1}" src="${x.preview}"><label><input type=checkbox ${x.include?'checked':''}> <strong></strong></label><small>${x.verified?'잔액 대조됨':'잔액 확인 필요'} · ${x.day||'날짜 없음'} ${x.time}</small><input aria-label="거래 일시" type=datetime-local value="${x.dt}"><input aria-label="거래명" maxlength=60 value="${esc(x.n)}" placeholder="거래명"><div class=flex><select aria-label="구분"><option value="1">입금</option><option value="-1" ${x.v<0?'selected':''}>출금</option></select><input aria-label="금액" type=number inputmode=numeric min=1 value="${Math.abs(x.v)}"></div></div>`).join('')+'</div><div class=bankbar><small id=bankInfo></small><button onclick="pop.close()">취소</button> <button id=postBank class=primary onclick="sendBank()">신규 등록</button></div>'
+ $('bankRows').oninput=bankUpdate;bankUpdate();pop.scrollTop=0
+}
+function bankUpdate(){
+ let blocks=[...$('bankRows').children]
+ let items=blocks.map(el=>{let [flag,date,name,sign,value]=el.querySelectorAll('input,select'),v=Number(sign.value)*Number(value.value);return {dt:date.value,n:normalName(name.value,v),v,include:flag.checked}})
+ let plan=bankPlan(items,db.rows),next=items.filter((x,i)=>plan[i]==='신규')
+ blocks.forEach((el,i)=>{let label=el.querySelector('strong'),dup=plan[i].endsWith('제외');label.textContent=plan[i];label.className=plan[i]==='신규'?'in':'out';el.querySelector('input').disabled=dup})
+ $('bankInfo').textContent='신규 '+next.length+'건 · 중복 후보 '+plan.filter(v=>v.endsWith('제외')).length+'건 · 미선택/확인 '+(items.length-next.length-plan.filter(v=>v.endsWith('제외')).length)+'건'
+ $('postBank').disabled=!next.length
+ return next.sort((a,b)=>a.dt.localeCompare(b.dt))
+}
+async function sendBank(){
+ if(!admin||scanning)return
+ let next=bankUpdate();if(!next.length)return;if(next.length>100)return alert('한 번에 100건까지 등록할 수 있습니다.')
+ let count=0,rev=db.rev,err=''
+ scanning=true;pop.oncancel=e=>e.preventDefault();pop.querySelectorAll('button,input,select').forEach(e=>e.disabled=true)
+ try{let result=await api('import',{items:next.map(x=>[x.dt,x.n,x.v]),rev});count=result.added}catch(e){err=e.message}
+ finally{scanning=false;pop.oncancel=null;tab=0;q='';filter=0;await refresh(next.at(-1).dt.slice(0,7));pop.close();batch=[];alert(count+'건 등록 완료'+(err?' · '+err+' 장부를 확인한 뒤 사진을 다시 선택하세요.':''))}
+}
+
 function edit(i,sign){
 let now=new Date(),[d,n,v,m,p]=db.rows[i]||[new Date(+now+32400000).toISOString().slice(0,16),'',sign,'',0]
-let uid=db.rows[i]?.[6],rev=db.rev;pop.innerHTML='<form id=f><h2>'+(v>0?'입금':'출금')+(i<0?' 등록':' 수정')+'</h2>거래 일시<input id=dt type=datetime-local min="2022-01-10T10:14" required value="'+d+'" '+(p?'readonly':'')+'>거래명<input id=who required maxlength=60 value="'+esc(n)+'">금액 (원)<input id=amount type=number inputmode=numeric min=1 max=99999999999 required value="'+(i<0?'':Math.abs(v))+'" '+(p?'readonly':'')+'>메모<input id=memo maxlength=200 value="'+esc(m)+'">영수증 사진 (선택)<input id=pic type=file accept="image/*"><div class=flex><button type=button onclick="pop.close()">취소</button><button class=primary>저장</button></div></form>'
+let uid=db.rows[i]?.[6],rev=db.rev;pop.innerHTML='<form id=f><h2>'+(v>0?'입금':'출금')+(i<0?' 등록':' 수정')+'</h2>'+(i<0&&admin?'<details class=bank><summary>입출금 내역 사진으로 등록</summary><small>최신 거래가 위에 있는 통장 캡처를 선택하세요. 사진 속 마지막 거래 연도를 확인하세요. 입금과 출금을 함께 읽습니다.</small>거래 연도<input id=bankyear type=number min=2022 max=2100 value="'+(period.value.slice(0,4)||now.getFullYear())+'"><input aria-label="입출금 내역 사진" type=file accept="image/*" multiple onchange="readBank(this)"></details>':'')+'거래 일시<input id=dt type=datetime-local min="2022-01-10T10:14" required value="'+d+'" '+(p?'readonly':'')+'>거래명<input id=who required maxlength=60 value="'+esc(n)+'">금액 (원)<input id=amount type=number inputmode=numeric min=1 max=99999999999 required value="'+(i<0?'':Math.abs(v))+'" '+(p?'readonly':'')+'>메모<input id=memo maxlength=200 value="'+esc(m)+'">영수증 사진 (선택)<input id=pic type=file accept="image/*"><div class=flex><button type=button onclick="pop.close()">취소</button><button class=primary>저장</button></div></form>'
 $('f').onsubmit=async e=>{e.preventDefault();let name=$('who').value.trim();if(!name)return;let row=[$('dt').value,name,Math.sign(v)*Number($('amount').value),$('memo').value.trim(),p,null];let btn=$('f').querySelector('.primary');btn.disabled=true;try{let photoData=await photo($('pic').files[0]);await api('save',{row,uid,rev,photo:photoData});tab=0;filter=0;q='';pop.close();await refresh(row[0].slice(0,7))}catch(err){alert(err.message)}finally{btn.disabled=false}}
 pop.showModal()}
 
